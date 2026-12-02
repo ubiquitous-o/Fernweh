@@ -57,7 +57,7 @@ export const TOPICS = [
 export const SORT_ORDERS = ['viewCount', 'relevance', 'date'];
 
 // 英語等のNGワード（\bはASCII単語境界なのでラテン文字専用）
-const EXCLUDE_PATTERNS = /\b(gaming|gameplay|fortnite|minecraft|gta|valorant|apex|cod|warzone|pubg|roblox|music|song|playlist|dj set|radio|podcast|talk|\w*news\w*|live tv|reaction|asmr|cooking|tutorial|how to|unbox|review|trailer|anime|cartoon|movie|film|episode|series|drama|vlog|mukbang|karaoke|concert|remix|GDP|population|count|disney|chatvote|room|earthquake|walking|dashboard|darshan|aarti|puja|pooja|bhajan|kirtan|satsang|masjid|salah|adhan|azan|quran|koran|worship|sermon|prayers?|rosary|church service|holy mass|santa misa|monitoring|seismic|live draw|live drawing|lotto|lottery|togel|jackpot|pcso|tracking)\b/i;
+const EXCLUDE_PATTERNS = /\b(gaming|gameplay|fortnite|minecraft|gta|valorant|apex|cod|warzone|pubg|roblox|music|song|playlist|dj set|radio|podcast|talk|\w*news\w*|live tv|reaction|asmr|cooking|tutorial|how to|unbox|review|trailer|anime|cartoon|movie|film|episode|series|drama|vlog|mukbang|karaoke|concert|remix|GDP|population|count|disney|chatvote|room|earthquake|walking|dashboard|darshan|aarti|puja|pooja|bhajan|kirtan|satsang|masjid|salah|adhan|azan|quran|koran|worship|sermon|prayers?|rosary|church service|holy mass|santa misa|monitoring|seismic|live draw|live drawing|lotto|lottery|togel|jackpot|pcso|tracking|tracker|weather radar|talksport|ambience|ambiance|white noise|(?:waves?|ocean|rain|storm|blizzard|waterfall|nature|water) sounds|sounds? (?:for|to) sleep|pre-?recorded|around the world|storm chasers?|canl[ıi] yay[ıi]n [İi]zle|t[üu]m b[öo]l[üu]mler|current time|real time clock|what time is it)\b/iu;
 // CJKのNGワード。JSの\bはCJKで機能しない（アニメ|ディズニー を\b付きで書くと
 // 絶対にマッチしない）ため、境界なしの部分一致で別パターンにする
 const EXCLUDE_PATTERNS_CJK = /(アニメ|ディズニー|ゲーム|実況|作業用|ラジオ|雑談|ニュース|地震|音楽|歌ってみた|게임|뉴스|노래방|音樂|新聞|遊戲|दर्शन|आरती|पूजा|صلاة|قرآن|أذان|礼拝|航班動態|塔台通訊)/;
@@ -72,12 +72,13 @@ function pick(arr) {
 }
 
 // 地域レシピ（regions.js）から現地語クエリを組む。
-// 現地語の検索語 × 現地の地名が最も強い。英語baseやトピック混合も少し混ぜる
+// 現地語の検索語 × 現地の地名が最も強い。英語baseやトピック混合も少し混ぜる。
+// 検索語だけ（地名なし）のクエリは出さない: 'webcam live' や 'cámara en directo' 単体は
+// 世界中の人気ライブ（トーク番組・作り物・寄せ集め）を拾い、その地域の映像は1本も返さなかった
 export function generateRegionQuery(region) {
   const r = Math.random();
   const term = pick(region.terms);
-  if (r < 0.4) return `${term} ${pick(region.places)}`;
-  if (r < 0.6) return term;
+  if (r < 0.55) return `${term} ${pick(region.places)}`;
   if (r < 0.8) return `${pick(BASE_QUERIES)} ${pick(region.places)}`;
   return `${term} ${pick(TOPICS)}`;
 }
@@ -144,11 +145,14 @@ export async function fetchVideoDescriptions(videoIds) {
 // （以前あった「全滅時は無除外で返す」フォールバックは、ゲーム配信だらけの
 // 検索結果が丸ごとプール入りする穴だった）
 export function filterCameraStreams(items) {
-  return items.filter((item) => {
-    const title = item.snippet.title;
-    if (EXCLUDE_CHANNELS.has(item.snippet.channelTitle)) return false;
-    if (EXCLUDE_PATTERNS.test(title)) return false;
-    if (EXCLUDE_PATTERNS_CJK.test(title)) return false;
-    return true;
-  });
+  return items.filter((item) => !isExcluded(item.snippet.title, item.snippet.channelTitle));
+}
+
+// 題名・チャンネル名がNGワード／NGチャンネルに当たるか。
+// 既存プールにも毎回掛けるので、NGワードを足せば次の実行でプールからも消える
+export function isExcluded(title, channel) {
+  if (EXCLUDE_CHANNELS.has(channel)) return true;
+  if (EXCLUDE_PATTERNS.test(title)) return true;
+  if (EXCLUDE_PATTERNS_CJK.test(title)) return true;
+  return false;
 }
