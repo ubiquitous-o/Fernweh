@@ -36,9 +36,10 @@ A fullscreen web app that automatically cycles through YouTube live cameras — 
 - Streams with no known location get no pillar: the readout raises a navigation error and the camera spins down into a crash on some distant land, whiting out into the stream
 - Realistic sky behind the Earth: a star field and the Milky Way that turn as the camera orbits, with the Sun, the Moon and the five naked-eye planets at their real positions (the Moon shows its real phase)
 - Corner globe showing the camera location: a see-through dotted globe on a dark glass disc — land is drawn as grey dots in three sizes (large inland, small along coasts and islands), with the far side showing through faintly. It turns steadily, north up, and the location is marked by a blinking neon dot; a tag with the place name and local time sits centred under the globe
-- Location detection from video title/channel/description ([Gemini API](https://ai.google.dev/) batch extraction + dictionary-first matching + fallback) with [Nominatim](https://nominatim.openstreetmap.org/) geocoding
-- Dictionary-first optimization: skips Gemini API for known locations, saving RPD quota
-- Auto-learning from geocache: previously resolved locations are merged into the dictionary at startup, reducing Gemini calls over time
+- Stream check by [Gemini API](https://ai.google.dev/): every new candidate is judged as a single-place live camera, a multi-place compilation, or something else (TV, talk, staged scenes); only cameras enter the pool
+- Location detection from video title/channel/description (Gemini batch extraction first, dictionary matching as the fallback) with [Nominatim](https://nominatim.openstreetmap.org/) geocoding
+- Auto-learning from geocache: previously resolved locations are merged into the dictionary at startup; a learned name only matches when its country or state is written alongside it
+- Balanced pool: at most 20 streams per world region (counted by where the camera actually is) and 3 per channel
 - Full video description fetching via YouTube videos.list API for improved location accuracy
 - Camera local time & time difference from your timezone (via [geo-tz](https://github.com/evansiroky/timezone-boundary-builder) at build-time)
 - Clock and 7-day weather forecast overlay (via [Open-Meteo](https://open-meteo.com/)) — off by default, turn it on in the settings panel
@@ -58,7 +59,10 @@ A fullscreen web app that automatically cycles through YouTube live cameras — 
 
 ```
 [GitHub Actions cron (every 2 hours)]
-  → YouTube Data API v3 search (8 queries/run)
+  → YouTube Data API v3 search (8 queries/run, per-region local-language queries)
+  → title blocklist → Gemini check: single-place live camera? (drops compilations / non-camera streams)
+  → location resolution (Gemini → dictionary → Nominatim)
+  → per-region cap (by where the camera actually is) + per-channel cap
   → public/videos.json → git push
 
 [GitHub Pages (static hosting)]
@@ -74,13 +78,12 @@ A fullscreen web app that automatically cycles through YouTube live cameras — 
 
 [Location Detection (build-time)]
   → Load geocache.json → merge into dictionary (auto-learning)
-  → Dictionary match first (hardcoded + learned locations)
   → Fetch full descriptions via YouTube videos.list API
-  → Unmatched items → Gemini API batch (gemini-2.5-flash-lite, 20/batch)
-  → Gemini result → dictionary coords or Nominatim geocoding
-  → Fallback → dictionary match on title/channel
+  → All new candidates → Gemini API batch (gemini-2.5-flash-lite, 20/batch): stream kind + place name
+  → Gemini place name → dictionary coords or Nominatim geocoding
+  → Fallback → dictionary match on title/channel (hardcoded + learned locations)
   → Nominatim cache → scripts/geocache.json (feeds next run's dictionary)
-  → geo-tz: coords → IANA timezone → videos.json
+  → geo-tz: coords → IANA timezone + world region → videos.json
 
 [Location Detection (runtime fallback)]
   → Title/channel → KNOWN_LOCATIONS dictionary match
@@ -105,7 +108,7 @@ A fullscreen web app that automatically cycles through YouTube live cameras — 
 1. Go to your repo's **Settings > Secrets and variables > Actions**
 2. Add secrets:
    - `YOUTUBE_API_KEY` = your YouTube API key
-   - `GEMINI_API_KEY` = your Gemini API key (optional — falls back to dictionary-only matching)
+   - `GEMINI_API_KEY` = your Gemini API key (optional — without it, streams are filtered by the title blocklist only and locations fall back to dictionary matching)
 3. Go to **Settings > Pages** and set source to the `main` branch, `/public` folder (or `/ (root)`)
 4. Go to **Actions** and manually trigger "Fetch Live Videos" to seed initial data
 
@@ -145,8 +148,8 @@ npm run start:local
 - Every 2 hours × 12 runs/day ≈ **~10,000 quota/day** (near free tier limit)
 
 **Gemini API (gemini-2.5-flash-lite)**
-- 0–1 batch request/run (skipped when all items are dictionary-matched)
-- Max 12 runs/day = **≤12 requests/day** (free tier: 20 RPD)
+- 1 batch request per 20 new candidates (every new candidate is checked), typically 1–5 requests/run
+- If a request fails or the quota runs out, those streams pass on the title blocklist alone and are re-checked on a later run
 
 ## Project Structure
 
@@ -185,7 +188,7 @@ fernweh/
 │   │   ├── youtube.js            # search / videos.list / filter / query generator
 │   │   ├── locations.js          # LOCATION_COORDS, LABELS, BLOCKLIST, dictionary matcher
 │   │   ├── geocode.js            # Nominatim client + geocache.json (with auto-learning)
-│   │   ├── gemini.js             # Batch location extraction via Gemini API
+│   │   ├── gemini.js             # Batch stream-kind check + location extraction via Gemini API
 │   │   ├── timezone.js           # geo-tz wrapper (coords → IANA timezone)
 │   │   └── resolveLocation.js    # 3-stage: Gemini → dict/geocode → title/channel fallback
 │   ├── geocache.json             # Nominatim cache (feeds next run's dictionary)
