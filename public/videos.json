@@ -1,5 +1,570 @@
 [
   {
+    "videoId": "tmlE1ct0cYk",
+    "title": "🔴 4K LIVE: Trainspotting on Prague Main Station | 24/7 LIVE",
+    "channel": "SlowTV",
+    "thumbnail": "https://i.ytimg.com/vi/tmlE1ct0cYk/hqdefault.jpg",
+    "query": "kamera na żywo Budapest",
+    "location": [
+      50.0874654,
+      14.4212535
+    ],
+    "locationName": "Prague, Czech Republic",
+    "timezone": "Europe/Prague",
+    "region": "eastern-europe",
+    "kind": "camera",
+    "fetchedAt": "2026-12-30T03:00:36.787Z"
+  },
+  {
+    "videoId": "WYRBaDygsYc",
+    "title": "Kamera Kościół Godów",
+    "channel": "Kamera Godów",
+    "thumbnail": "https://i.ytimg.com/vi/WYRBaDygsYc/hqdefault.jpg",
+    "query": "kamera na żywo Tatra",
+    "location": [
+      50.9666726,
+      21.187721
+    ],
+    "locationName": "Godów, Poland",
+    "timezone": "Europe/Warsaw",
+    "region": "eastern-europe",
+    "kind": "camera",
+    "fetchedAt": "2026-12-30T03:00:38.376Z"
+  },
+  {
+    "videoId": "ieOQ3lbelow",
+    "title": "Przehyba 1175 m n.p.m. | MultiCamStream | RadioTeam Polska",
+    "channel": "Przehyba 1175 m n.p.m.",
+    "thumbnail": "https://i.ytimg.com/vi/ieOQ3lbelow/hqdefault.jpg",
+    "query": "kamera na żywo Tatra",
+    "location": [
+      49.4656108,
+      20.560115
+    ],
+    "locationName": "Przehyba, Poland",
+    "timezone": "Europe/Warsaw",
+    "region": "eastern-europe",
+    "kind": "camera",
+    "fetchedAt": "2026-12-30T03:00:38.382Z"
+  },
+  {
+    "videoId": "jDosKRQpUbk",
+    "title": "ŚRODA ŚLĄSKA LIVE 24/7 | rynek na żywo | kamera miejska | Market Square Webcam Poland",
+    "channel": "TVi ROLAND",
+    "thumbnail": "https://i.ytimg.com/vi/jDosKRQpUbk/hqdefault.jpg",
+    "query": "kamera na żywo Tatra",
+    "location": [
+      51.1638949,
+      16.5942505
+    ],
+    "locationName": "Środa Śląska, Poland",
+    "timezone": "Europe/Warsaw",
+    "region": "eastern-europe",
+    "kind": "camera",
+    "fetchedAt": "2026-12-30T03:00:39.653Z"
+  },
+  {
+    "videoId": "GeGeBwc1tm4",
+    "title": "Piwniczna-Zdrój | Rynek",
+    "channel": "Miasto i Gmina Piwniczna-Zdrój",
+    "thumbnail": "https://i.ytimg.com/vi/GeGeBwc1tm4/hqdefault.jpg",
+    "query": "kamera na żywo Tatra",
+    "location": [
+      49.4406462,
+      20.7142303
+    ],
+    "locationName": "Piwniczna-Zdrój, Poland",
+    "timezone": "Europe/Warsaw",
+    "region": "eastern-europe",
+    "kind": "camera",
+    "fetchedAt": "2026-12-30T03:00:41.019Z"
+  },
+  {
+    "videoId": "56gp_U1l9U0",
+    "title": "Rondo Turbinowe Limanowa – Kamera na żywo 24/7 | Ruch drogowy i pogoda",
+    "channel": "EL-SAFE",
+    "thumbnail": "https://i.ytimg.com/vi/56gp_U1l9U0/hqdefault.jpg",
+    "query": "kamera na żywo Tatra",
+    "location": [
+      49.7061713,
+      20.4217266
+    ],
+    "locationName": "Limanowa, Poland",
+    "timezone": "Europe/Warsaw",
+    "region": "eastern-europe",
+    "kind": "camera",
+    "fetchedAt": "2026-12-30T03:00:41.019Z"
+  },
+  {
+    "videoId": "dxBXz86QrSM",
+    "title": "Kamery.Mielec.pl - widok szczegółowy remontu drogi w Woli Mieleckiej",
+    "channel": "Kamery Mielec",
+    "thumbnail": "https://i.ytimg.com/vi/dxBXz86QrSM/hqdefault.jpg",
+    "query": "kamera na żywo Tatra",
+    "location": [
+      50.2815451,
+      21.387955
+    ],
+    "locationName": "Wola Mielecka, Poland",
+    "timezone": "Europe/Warsaw",
+    "region": "eastern-europe",
+    "kind": "camera",
+    "fetchedAt": "2026-12-30T03:00:41.019Z"
+  },
+  {
+    "videoId": "4BQw6n_WVGY",
+    "title": "Kamera Urzędu Miasta w Kazimierzu Dolnym - Rynek",
+    "channel": "Kazimierz Dolny",
+    "thumbnail": "https://i.ytimg.com/vi/4BQw6n_WVGY/hqdefault.jpg",
+    "query": "kamera na żywo Tatra",
+    "location": [
+      51.3220058,
+      21.947372
+    ],
+    "locationName": "Kazimierz Dolny, Poland",
+    "timezone": "Europe/Warsaw",
+    "region": "eastern-europe",
+    "kind": "camera",
+    "fetchedAt": "2026-12-30T03:00:41.019Z"
+  },
+  {
+    "videoId": "wSkNa6-VNMw",
+    "title": "Hala Lipowska 1324 m n.p.m. | Kamera PTZ | RadioTeam Polska",
+    "channel": "Hala Lipowska 1324 m n.p.m.",
+    "thumbnail": "https://i.ytimg.com/vi/wSkNa6-VNMw/hqdefault.jpg",
+    "query": "kamera na żywo Tatra",
+    "location": [
+      49.52977,
+      19.2241438
+    ],
+    "locationName": "Hala Lipowska, Poland",
+    "timezone": "Europe/Warsaw",
+    "region": "eastern-europe",
+    "kind": "camera",
+    "fetchedAt": "2026-12-30T03:00:42.363Z"
+  },
+  {
+    "videoId": "jH43yXDmclA",
+    "title": "Hvar, Croatia ☀ LIVE 24/7 WebCam",
+    "channel": "Hvar Live",
+    "thumbnail": "https://i.ytimg.com/vi/jH43yXDmclA/hqdefault.jpg",
+    "query": "kamera na żywo Tatra",
+    "location": [
+      43.1739411,
+      16.5565161
+    ],
+    "locationName": "Hvar, Croatia",
+    "timezone": "Europe/Belgrade",
+    "region": "southern-europe",
+    "kind": "camera",
+    "fetchedAt": "2026-12-30T03:00:42.363Z"
+  },
+  {
+    "videoId": "_dUioy1Jizc",
+    "title": "Kazimierz Dolny - kamera w Kazimierzu Dolnym, kamera internetowa: Rynek, Senatorska, Fara",
+    "channel": "OtoNoclegi - Noclegi w Polsce",
+    "thumbnail": "https://i.ytimg.com/vi/_dUioy1Jizc/hqdefault.jpg",
+    "query": "kamera na żywo Tatra",
+    "location": [
+      51.3220058,
+      21.947372
+    ],
+    "locationName": "Kazimierz Dolny, Poland",
+    "timezone": "Europe/Warsaw",
+    "region": "eastern-europe",
+    "kind": "camera",
+    "fetchedAt": "2026-12-30T03:00:42.363Z"
+  },
+  {
+    "videoId": "8uAVQFnFDZM",
+    "title": "Kamery.Mielec.pl - widok szerokokątny remontu drogi w Woli Mieleckiej",
+    "channel": "Kamery Mielec",
+    "thumbnail": "https://i.ytimg.com/vi/8uAVQFnFDZM/hqdefault.jpg",
+    "query": "kamera na żywo Tatra",
+    "location": [
+      50.2815451,
+      21.387955
+    ],
+    "locationName": "Wola Mielecka, Poland",
+    "timezone": "Europe/Warsaw",
+    "region": "eastern-europe",
+    "kind": "camera",
+    "fetchedAt": "2026-12-30T03:00:42.363Z"
+  },
+  {
+    "videoId": "gXm3PGF4z0s",
+    "title": "Roma Live Cam - Rione Prati, Cupola di San Pietro",
+    "channel": "Webcam Italia",
+    "thumbnail": "https://i.ytimg.com/vi/gXm3PGF4z0s/hqdefault.jpg",
+    "query": "live camera Rome",
+    "location": null,
+    "locationName": null,
+    "timezone": null,
+    "region": "southern-europe",
+    "kind": null,
+    "fetchedAt": "2026-12-30T03:00:42.538Z"
+  },
+  {
+    "videoId": "a1mcaV3Sf9U",
+    "title": "🔴 LIVE 24/7  Rolling Cam Venice - Live Cam in Venice Italy - Livecam en direct #venice",
+    "channel": "I Love You Venice",
+    "thumbnail": "https://i.ytimg.com/vi/a1mcaV3Sf9U/hqdefault.jpg",
+    "query": "live camera Rome",
+    "location": [
+      45.44,
+      12.32
+    ],
+    "locationName": "Venice, Italy",
+    "timezone": "Europe/Rome",
+    "region": "southern-europe",
+    "kind": null,
+    "fetchedAt": "2026-12-30T03:00:42.558Z"
+  },
+  {
+    "videoId": "EEM7a3mHMR4",
+    "title": "Vatican Media Live - English",
+    "channel": "Vatican News - English",
+    "thumbnail": "https://i.ytimg.com/vi/EEM7a3mHMR4/hqdefault.jpg",
+    "query": "live camera Rome",
+    "location": [
+      41.9034912,
+      12.4528349
+    ],
+    "locationName": "Vatican",
+    "timezone": "Europe/Rome",
+    "region": "southern-europe",
+    "kind": null,
+    "fetchedAt": "2026-12-30T03:00:42.559Z"
+  },
+  {
+    "videoId": "IZtH_58-jKI",
+    "title": "Roma Webcam Live - Monte Mario",
+    "channel": "Webcam Italia",
+    "thumbnail": "https://i.ytimg.com/vi/IZtH_58-jKI/hqdefault.jpg",
+    "query": "live camera Rome",
+    "location": null,
+    "locationName": null,
+    "timezone": null,
+    "region": "southern-europe",
+    "kind": null,
+    "fetchedAt": "2026-12-30T03:00:42.562Z"
+  },
+  {
+    "videoId": "GQbUdGhHw_o",
+    "title": "🔴 4K View of the Ponte delle Guglie and Strada Nova - Live Stream from Hotel Marte Venice",
+    "channel": "I Love You Venice",
+    "thumbnail": "https://i.ytimg.com/vi/GQbUdGhHw_o/hqdefault.jpg",
+    "query": "live camera Rome",
+    "location": [
+      45.44,
+      12.32
+    ],
+    "locationName": "Venice, Italy",
+    "timezone": "Europe/Rome",
+    "region": "southern-europe",
+    "kind": null,
+    "fetchedAt": "2026-12-30T03:00:42.584Z"
+  },
+  {
+    "videoId": "gzgrofStPJ0",
+    "title": "🔴 Venice Italy Live Webcam - Dorsoduro in Live Streaming from Hotel American Dinesen - Full HD",
+    "channel": "I Love You Venice",
+    "thumbnail": "https://i.ytimg.com/vi/gzgrofStPJ0/hqdefault.jpg",
+    "query": "live camera Rome",
+    "location": [
+      45.4331323,
+      12.3190338
+    ],
+    "locationName": "Dorsoduro, Venice, Italy",
+    "timezone": "Europe/Rome",
+    "region": "southern-europe",
+    "kind": null,
+    "fetchedAt": "2026-12-30T03:00:42.597Z"
+  },
+  {
+    "videoId": "r6_6NNEwFgg",
+    "title": "Vatican Media Live",
+    "channel": "Vatican News",
+    "thumbnail": "https://i.ytimg.com/vi/r6_6NNEwFgg/hqdefault.jpg",
+    "query": "live camera Rome",
+    "location": [
+      41.9034912,
+      12.4528349
+    ],
+    "locationName": "Vatican",
+    "timezone": "Europe/Rome",
+    "region": "southern-europe",
+    "kind": null,
+    "fetchedAt": "2026-12-30T03:00:42.598Z"
+  },
+  {
+    "videoId": "3nyPER2kzqk",
+    "title": "EarthCam Live: Dublin, Ireland",
+    "channel": "EarthCam",
+    "thumbnail": "https://i.ytimg.com/vi/3nyPER2kzqk/hqdefault.jpg",
+    "query": "live camera Rome",
+    "location": [
+      53.35,
+      -6.26
+    ],
+    "locationName": "Ireland",
+    "timezone": "Europe/London",
+    "region": "western-europe",
+    "kind": null,
+    "fetchedAt": "2026-12-30T03:00:42.616Z"
+  },
+  {
+    "videoId": "CkNeltsc5ps",
+    "title": "🔴Assisi Live Webcam Piazza del Comune",
+    "channel": "Umbria Webcam",
+    "thumbnail": "https://i.ytimg.com/vi/CkNeltsc5ps/hqdefault.jpg",
+    "query": "live camera Rome",
+    "location": [
+      43.0711952,
+      12.6146669
+    ],
+    "locationName": "Assisi",
+    "timezone": "Europe/Rome",
+    "region": "southern-europe",
+    "kind": null,
+    "fetchedAt": "2026-12-30T03:00:42.629Z"
+  },
+  {
+    "videoId": "5uP969_lHVU",
+    "title": "Vatican LIVE: Pope Leo XIV Presides Over Christmas Eve Mass at St. Peter's Basilica | Christmas 2026",
+    "channel": "Hook Global",
+    "thumbnail": "https://i.ytimg.com/vi/5uP969_lHVU/hqdefault.jpg",
+    "query": "live camera Rome",
+    "location": [
+      41.9034912,
+      12.4528349
+    ],
+    "locationName": "Vatican",
+    "timezone": "Europe/Rome",
+    "region": "southern-europe",
+    "kind": null,
+    "fetchedAt": "2026-12-30T03:00:42.649Z"
+  },
+  {
+    "videoId": "zMCea32gpmg",
+    "title": "EarthCam Live:  Abbey Road Crossing (London, England)",
+    "channel": "EarthCam",
+    "thumbnail": "https://i.ytimg.com/vi/zMCea32gpmg/hqdefault.jpg",
+    "query": "live camera Rome",
+    "location": [
+      51.5340316,
+      -0.1795072
+    ],
+    "locationName": "Abbey Road, London, England",
+    "timezone": "Europe/London",
+    "region": "western-europe",
+    "kind": null,
+    "fetchedAt": "2026-12-30T03:00:42.649Z"
+  },
+  {
+    "videoId": "gW-upYJcuSE",
+    "title": "Vatican Media Live - Italiano",
+    "channel": "Vatican News - Italiano",
+    "thumbnail": "https://i.ytimg.com/vi/gW-upYJcuSE/hqdefault.jpg",
+    "query": "live camera Rome",
+    "location": [
+      41.9034912,
+      12.4528349
+    ],
+    "locationName": "Vatican",
+    "timezone": "Europe/Rome",
+    "region": "southern-europe",
+    "kind": null,
+    "fetchedAt": "2026-12-30T03:00:42.650Z"
+  },
+  {
+    "videoId": "NIuO6hrFTrg",
+    "title": "🔴 Wetter-Panorama – 24/7 LIVE Stream Webcams Österreich",
+    "channel": "feratel – your window to the world",
+    "thumbnail": "https://i.ytimg.com/vi/NIuO6hrFTrg/hqdefault.jpg",
+    "query": "webcam live Budapest",
+    "location": [
+      47.59397,
+      14.12456
+    ],
+    "locationName": "Österreich",
+    "timezone": "Europe/Vienna",
+    "region": "western-europe",
+    "kind": null,
+    "fetchedAt": "2026-12-30T03:00:42.732Z"
+  },
+  {
+    "videoId": "Li3Dvqlo5uE",
+    "title": "🔴 Destination Deutschland – 24/7 LIVE Stream Webcams Germany",
+    "channel": "feratel – your window to the world",
+    "thumbnail": "https://i.ytimg.com/vi/Li3Dvqlo5uE/hqdefault.jpg",
+    "query": "webcam live Budapest",
+    "location": [
+      52.52,
+      13.41
+    ],
+    "locationName": "Germany",
+    "timezone": "Europe/Berlin",
+    "region": "western-europe",
+    "kind": null,
+    "fetchedAt": "2026-12-30T03:00:42.778Z"
+  },
+  {
+    "videoId": "1phWWCgzXgM",
+    "title": "Amsterdam - Stationseiland - Centraal station (4G mobile connection)",
+    "channel": "Bouwwebcam - live stream & timelapse video",
+    "thumbnail": "https://i.ytimg.com/vi/1phWWCgzXgM/hqdefault.jpg",
+    "query": "webcam live Budapest",
+    "location": [
+      52.37,
+      4.9
+    ],
+    "locationName": "Amsterdam, Netherlands",
+    "timezone": "Europe/Brussels",
+    "region": "western-europe",
+    "kind": null,
+    "fetchedAt": "2026-12-30T03:00:42.779Z"
+  },
+  {
+    "videoId": "JkkMj6V2IJg",
+    "title": "🔴 Bryant Park LIVE 24/7 ⛸️ NYC Ice Skating Cam | Winter Village New York",
+    "channel": "Volcoholics - Wild Horizons",
+    "thumbnail": "https://i.ytimg.com/vi/JkkMj6V2IJg/hqdefault.jpg",
+    "query": "webcam live Budapest",
+    "location": [
+      40.7537509,
+      -73.9835428
+    ],
+    "locationName": "Bryant Park, New York",
+    "timezone": "America/New_York",
+    "region": "usa",
+    "kind": null,
+    "fetchedAt": "2026-12-30T03:00:42.825Z"
+  },
+  {
+    "videoId": "Mf_qId_7mlM",
+    "title": "🔴LIVE🔴 Mackinac Bridge Camera from the Riviera Motel in Mackinaw City",
+    "channel": "Riviera Motel of Mackinaw City",
+    "thumbnail": "https://i.ytimg.com/vi/Mf_qId_7mlM/hqdefault.jpg",
+    "query": "live camera Mecca",
+    "location": null,
+    "locationName": null,
+    "timezone": null,
+    "region": "middle-east",
+    "kind": null,
+    "fetchedAt": "2026-12-30T03:00:42.850Z"
+  },
+  {
+    "videoId": "0ImA9IcyQwA",
+    "title": "🏝️ Klein Curaçao | Mermaid Boat Trips | LIVE Cam",
+    "channel": "SHOWME Caribbean",
+    "thumbnail": "https://i.ytimg.com/vi/0ImA9IcyQwA/hqdefault.jpg",
+    "query": "live camera Mecca",
+    "location": [
+      11.9889764,
+      -68.6430641
+    ],
+    "locationName": "Klein Curaçao, Curaçao",
+    "timezone": "America/Puerto_Rico",
+    "region": "central-america-caribbean",
+    "kind": null,
+    "fetchedAt": "2026-12-30T03:00:42.855Z"
+  },
+  {
+    "videoId": "Efd3GqK0CxY",
+    "title": "POWERFUL SPIN RUQYAH – BREAK SIHR, REMOVE JINN & EVIL SPIRITS FROM YOUR HOME",
+    "channel": "Nurul Qurani",
+    "thumbnail": "https://i.ytimg.com/vi/Efd3GqK0CxY/hqdefault.jpg",
+    "query": "live camera Mecca",
+    "location": null,
+    "locationName": null,
+    "timezone": null,
+    "region": "middle-east",
+    "kind": null,
+    "fetchedAt": "2026-12-30T03:00:42.877Z"
+  },
+  {
+    "videoId": "-OgInQPgeoY",
+    "title": "Namoz vaqtlari Toshkent bugun | 5 mahal | Намоз вақтлари | Namaz waqtları Live 24/7",
+    "channel": "Colo Terra Games",
+    "thumbnail": "https://i.ytimg.com/vi/-OgInQPgeoY/hqdefault.jpg",
+    "query": "live camera Mecca",
+    "location": null,
+    "locationName": null,
+    "timezone": null,
+    "region": "middle-east",
+    "kind": null,
+    "fetchedAt": "2026-12-30T03:00:42.906Z"
+  },
+  {
+    "videoId": "8hMrHV3oLu4",
+    "title": "🔴 Madani Channel Urdu Live | 24/7 Islamic Live Stream | Dawat-e-Islami",
+    "channel": "Madani Channel Urdu Live",
+    "thumbnail": "https://i.ytimg.com/vi/8hMrHV3oLu4/hqdefault.jpg",
+    "query": "live camera Mecca",
+    "location": null,
+    "locationName": null,
+    "timezone": null,
+    "region": "middle-east",
+    "kind": null,
+    "fetchedAt": "2026-12-30T03:00:42.930Z"
+  },
+  {
+    "videoId": "fV2ZyuVGv1A",
+    "title": "✈️ Aeroporto de Chapecó AO VIVO - SBCH XAP Live - Tráfego aéreo em tempo real com fonia #chapeco",
+    "channel": "Portal Chapecó",
+    "thumbnail": "https://i.ytimg.com/vi/fV2ZyuVGv1A/hqdefault.jpg",
+    "query": "live camera Mecca",
+    "location": null,
+    "locationName": null,
+    "timezone": null,
+    "region": "middle-east",
+    "kind": null,
+    "fetchedAt": "2026-12-30T03:00:42.955Z"
+  },
+  {
+    "videoId": "q3KJt-SZc2s",
+    "title": "【4K】台東金樽 即時影像 Taitung Jinzun Live Camera",
+    "channel": "Amazing Taitung 台東就醬玩",
+    "thumbnail": "https://i.ytimg.com/vi/q3KJt-SZc2s/hqdefault.jpg",
+    "query": "live camera Mecca",
+    "location": null,
+    "locationName": null,
+    "timezone": null,
+    "region": "middle-east",
+    "kind": null,
+    "fetchedAt": "2026-12-30T03:00:42.991Z"
+  },
+  {
+    "videoId": "-Cxc9n0PcAo",
+    "title": "EBISU CIRCUIT [WEST 201]",
+    "channel": "EBISU CIRCUIT [WEST 201]",
+    "thumbnail": "https://i.ytimg.com/vi/-Cxc9n0PcAo/hqdefault.jpg",
+    "query": "live camera Mecca",
+    "location": null,
+    "locationName": null,
+    "timezone": null,
+    "region": "middle-east",
+    "kind": null,
+    "fetchedAt": "2026-12-30T03:00:42.993Z"
+  },
+  {
+    "videoId": "g4mpc2I5lhc",
+    "title": "Algonac, Michigan USA | StreamTime LIVE",
+    "channel": "StreamTime Live",
+    "thumbnail": "https://i.ytimg.com/vi/g4mpc2I5lhc/hqdefault.jpg",
+    "query": "live camera Ganges",
+    "location": [
+      43.6211955,
+      -84.6824346
+    ],
+    "locationName": "Michigan USA",
+    "timezone": "America/Detroit",
+    "region": "usa",
+    "kind": null,
+    "fetchedAt": "2026-12-30T03:00:42.994Z"
+  },
+  {
     "videoId": "bbjwotvAvDM",
     "title": "🔴 Toronto 4K LIVE Cam | CN Tower • Lake Ontario • Skyline | Lofi & Soft Jazz BGM 24/7 🍁",
     "channel": "TorontoLive4k",
@@ -512,22 +1077,6 @@
     "fetchedAt": "2026-12-30T02:37:15.640Z"
   },
   {
-    "videoId": "0qChs9PkjgA",
-    "title": "Limone Piemonte Live Cam - San Giovanni",
-    "channel": "Live Cam Italia",
-    "thumbnail": "https://i.ytimg.com/vi/0qChs9PkjgA/hqdefault.jpg",
-    "query": "24/7 live cam Svalbard",
-    "location": [
-      44.202726,
-      7.576336
-    ],
-    "locationName": "Limone Piemonte, Italy",
-    "timezone": "Europe/Rome",
-    "region": "southern-europe",
-    "kind": "camera",
-    "fetchedAt": "2026-12-30T02:37:15.644Z"
-  },
-  {
     "videoId": "wAdTV6Uc5eA",
     "title": "Geiranger Live",
     "channel": "Hotel Union Geiranger",
@@ -540,22 +1089,6 @@
     "locationName": "Geiranger, Norway",
     "timezone": "Europe/Berlin",
     "region": "nordic",
-    "kind": "camera",
-    "fetchedAt": "2026-12-30T02:37:15.644Z"
-  },
-  {
-    "videoId": "JgdRpYxwt4s",
-    "title": "Live Sky View Lanzarote – How is the weather like today?",
-    "channel": "WingCam",
-    "thumbnail": "https://i.ytimg.com/vi/JgdRpYxwt4s/hqdefault.jpg",
-    "query": "24/7 live cam Svalbard",
-    "location": [
-      29.0397081,
-      -13.6362916
-    ],
-    "locationName": "Lanzarote, Spain",
-    "timezone": "Atlantic/Canary",
-    "region": "southern-europe",
     "kind": "camera",
     "fetchedAt": "2026-12-30T02:37:15.644Z"
   },
@@ -605,22 +1138,6 @@
     "fetchedAt": "2026-12-30T02:37:15.650Z"
   },
   {
-    "videoId": "ADIMaoywNuw",
-    "title": "1 Eaglet, 1 Egg | Winter Park Eagle Cam | Overhead Cam | Chat Enabled",
-    "channel": "Winter Park Eagle Cam",
-    "thumbnail": "https://i.ytimg.com/vi/ADIMaoywNuw/hqdefault.jpg",
-    "query": "live camera bird nest",
-    "location": [
-      28.5977707,
-      -81.3510264
-    ],
-    "locationName": "Winter Park",
-    "timezone": "America/New_York",
-    "region": "usa",
-    "kind": null,
-    "fetchedAt": "2026-12-30T02:37:15.651Z"
-  },
-  {
     "videoId": "y9t1g8Ike6g",
     "title": "LIVE Bird Feeder & Wildlife Cam - Gettysburg, PA",
     "channel": "Gettysburg LiveCam",
@@ -643,22 +1160,6 @@
     "locationName": null,
     "timezone": null,
     "region": "middle-east",
-    "kind": null,
-    "fetchedAt": "2026-12-30T02:37:15.655Z"
-  },
-  {
-    "videoId": "6f-D2AjeEi0",
-    "title": "LIVE American Barn Owl Florida Cam 2| The Charter Group of Wildlife Ecology| University of Florida",
-    "channel": "Charter Group Birdcams ציפורים אונליין קבוצת צ'רטר",
-    "thumbnail": "https://i.ytimg.com/vi/6f-D2AjeEi0/hqdefault.jpg",
-    "query": "live camera bird nest",
-    "location": [
-      27.99,
-      -81.76
-    ],
-    "locationName": "Florida, USA",
-    "timezone": "America/New_York",
-    "region": "usa",
     "kind": null,
     "fetchedAt": "2026-12-30T02:37:15.655Z"
   },
@@ -689,19 +1190,6 @@
     "fetchedAt": "2026-12-30T02:37:15.704Z"
   },
   {
-    "videoId": "GGIE1E-kaMQ",
-    "title": "Decorah Eagles - North Nest - 4k powered by EXPLORE.org",
-    "channel": "Explore Live Nature Cams",
-    "thumbnail": "https://i.ytimg.com/vi/GGIE1E-kaMQ/hqdefault.jpg",
-    "query": "live camera bird nest",
-    "location": null,
-    "locationName": null,
-    "timezone": null,
-    "region": "middle-east",
-    "kind": null,
-    "fetchedAt": "2026-12-30T02:37:15.706Z"
-  },
-  {
     "videoId": "pZkj95YqQvM",
     "title": "Ōamaru Penguins Nest",
     "channel": "Ōamaru Penguins",
@@ -716,35 +1204,6 @@
     "region": "oceania",
     "kind": null,
     "fetchedAt": "2026-12-30T02:37:15.714Z"
-  },
-  {
-    "videoId": "OM29Xyce734",
-    "title": "🔴 squirrel babies born July 15, 2026 in Nest 3 - #SqNL - 3of7🇺🇸🎗🇺🇦",
-    "channel": "SquirrelNest Live",
-    "thumbnail": "https://i.ytimg.com/vi/OM29Xyce734/hqdefault.jpg",
-    "query": "live camera bird nest",
-    "location": null,
-    "locationName": null,
-    "timezone": null,
-    "region": "middle-east",
-    "kind": null,
-    "fetchedAt": "2026-12-30T02:37:15.744Z"
-  },
-  {
-    "videoId": "FefBhyyUo60",
-    "title": "LIVE Barn Owl/ Pigeon Israel 4K Cam 1| WBAIS GAIA |The Charter Group of Wildlife Ecology",
-    "channel": "Charter Group Birdcams ציפורים אונליין קבוצת צ'רטר",
-    "thumbnail": "https://i.ytimg.com/vi/FefBhyyUo60/hqdefault.jpg",
-    "query": "live camera bird nest",
-    "location": [
-      31.77,
-      35.21
-    ],
-    "locationName": "Israel",
-    "timezone": "Asia/Jerusalem",
-    "region": "middle-east",
-    "kind": "camera",
-    "fetchedAt": "2026-12-30T02:37:15.749Z"
   },
   {
     "videoId": "Dr5zebXpO-M",
@@ -859,70 +1318,6 @@
     "fetchedAt": "2026-12-30T02:37:17.106Z"
   },
   {
-    "videoId": "9u2mhm0KoTg",
-    "title": "🔴 Live: Rio Boat",
-    "channel": "SlowTV",
-    "thumbnail": "https://i.ytimg.com/vi/9u2mhm0KoTg/hqdefault.jpg",
-    "query": "live webcam Rhine",
-    "location": [
-      50.6397849,
-      14.0489408
-    ],
-    "locationName": "Elbe River, Czech Republic",
-    "timezone": "Europe/Prague",
-    "region": "eastern-europe",
-    "kind": "camera",
-    "fetchedAt": "2026-12-30T02:37:17.112Z"
-  },
-  {
-    "videoId": "0dYGpPR4ygE",
-    "title": "Live Rhine Falls - Rheinfall  Europes biggest waterfall",
-    "channel": "FORIN Security",
-    "thumbnail": "https://i.ytimg.com/vi/0dYGpPR4ygE/hqdefault.jpg",
-    "query": "live webcam Rhine",
-    "location": [
-      47.6811644,
-      8.6197347
-    ],
-    "locationName": "Neuhausen, Switzerland",
-    "timezone": "Europe/Zurich",
-    "region": "western-europe",
-    "kind": "camera",
-    "fetchedAt": "2026-12-30T02:37:17.112Z"
-  },
-  {
-    "videoId": "jtLh8BdmHUU",
-    "title": "Hotel East West Basel",
-    "channel": "Christian Hüttenmoser",
-    "thumbnail": "https://i.ytimg.com/vi/jtLh8BdmHUU/hqdefault.jpg",
-    "query": "live webcam Rhine",
-    "location": [
-      47.5581077,
-      7.5878261
-    ],
-    "locationName": "Basel, Switzerland",
-    "timezone": "Europe/Zurich",
-    "region": "western-europe",
-    "kind": "camera",
-    "fetchedAt": "2026-12-30T02:37:17.113Z"
-  },
-  {
-    "videoId": "QIt1FaDMnQc",
-    "title": "Luzern live - Lucerne live",
-    "channel": "Tele1 - Zentralschweizer Fernsehen",
-    "thumbnail": "https://i.ytimg.com/vi/QIt1FaDMnQc/hqdefault.jpg",
-    "query": "live webcam Rhine",
-    "location": [
-      47.0505452,
-      8.3054682
-    ],
-    "locationName": "Lucerne, Switzerland",
-    "timezone": "Europe/Zurich",
-    "region": "western-europe",
-    "kind": "camera",
-    "fetchedAt": "2026-12-30T02:37:17.113Z"
-  },
-  {
     "videoId": "rxyNjFKwzJA",
     "title": "🔴🚢 Vancouver LIVE Cam | Cruise Ship LiveStream 24/7 | City Views & Canada Place | Alaska Season 2027",
     "channel": "Vancouver City Views",
@@ -937,35 +1332,6 @@
     "region": "canada",
     "kind": null,
     "fetchedAt": "2026-12-30T02:37:17.125Z"
-  },
-  {
-    "videoId": "JOh4duUK5J0",
-    "title": "Hagen Webcam LIVE 4K | Hagen NRW – Germany 🇩🇪 | Panorama 24/7",
-    "channel": "SM",
-    "thumbnail": "https://i.ytimg.com/vi/JOh4duUK5J0/hqdefault.jpg",
-    "query": "live webcam Rhine",
-    "location": [
-      52.52,
-      13.41
-    ],
-    "locationName": "Germany",
-    "timezone": "Europe/Berlin",
-    "region": "western-europe",
-    "kind": null,
-    "fetchedAt": "2026-12-30T02:37:17.141Z"
-  },
-  {
-    "videoId": "N4a_PJIiDP0",
-    "title": "RMWB River Camera",
-    "channel": "Regional Municipality of Wood Buffalo",
-    "thumbnail": "https://i.ytimg.com/vi/N4a_PJIiDP0/hqdefault.jpg",
-    "query": "live webcam Rhine",
-    "location": null,
-    "locationName": null,
-    "timezone": null,
-    "region": "western-europe",
-    "kind": null,
-    "fetchedAt": "2026-12-30T02:37:17.143Z"
   },
   {
     "videoId": "fO9e9jnhYK8",
@@ -1008,38 +1374,6 @@
     "region": "south-asia",
     "kind": null,
     "fetchedAt": "2026-12-30T02:37:17.234Z"
-  },
-  {
-    "videoId": "4QJEibrt9B8",
-    "title": "International Space Station ISS Live 24/7 🌍 Earth from Space",
-    "channel": "Dream Trips",
-    "thumbnail": "https://i.ytimg.com/vi/4QJEibrt9B8/hqdefault.jpg",
-    "query": "live view India",
-    "location": [
-      45.0799046,
-      7.5990066
-    ],
-    "locationName": "International Space Station",
-    "timezone": "Europe/Rome",
-    "region": "southern-europe",
-    "kind": null,
-    "fetchedAt": "2026-12-30T02:37:17.237Z"
-  },
-  {
-    "videoId": "QrUisSNNwrA",
-    "title": "ISS LIVE 24/7: Earth From Space | International Space Station Live View",
-    "channel": "Dream Trips",
-    "thumbnail": "https://i.ytimg.com/vi/QrUisSNNwrA/hqdefault.jpg",
-    "query": "live view India",
-    "location": [
-      45.0799046,
-      7.5990066
-    ],
-    "locationName": "International Space Station",
-    "timezone": "Europe/Rome",
-    "region": "southern-europe",
-    "kind": null,
-    "fetchedAt": "2026-12-30T02:37:17.237Z"
   },
   {
     "videoId": "MFBg-DbQBwk",
@@ -1343,22 +1677,6 @@
     "fetchedAt": "2026-12-30T00:06:37.864Z"
   },
   {
-    "videoId": "Deo_lcwn8lk",
-    "title": "🔴 LIVE: Planespotting at Prague Vaclav Havel Airport, Prague | 24/7 LIVE",
-    "channel": "SlowTV",
-    "thumbnail": "https://i.ytimg.com/vi/Deo_lcwn8lk/hqdefault.jpg",
-    "query": "بث مباشر كاميرا Dubai",
-    "location": [
-      50.0874654,
-      14.4212535
-    ],
-    "locationName": "Prague, Czech Republic",
-    "timezone": "Europe/Prague",
-    "region": "eastern-europe",
-    "kind": "camera",
-    "fetchedAt": "2026-12-30T00:06:37.864Z"
-  },
-  {
     "videoId": "IAkRcsPDO8w",
     "title": "🌴 Royal Sea Aquarium Resort | Curacao | LIVE Cam",
     "channel": "SHOWME Caribbean",
@@ -1423,22 +1741,6 @@
     "fetchedAt": "2026-12-30T00:06:37.864Z"
   },
   {
-    "videoId": "KT9F8TGaNW8",
-    "title": "🔴 LIVE | Webcam Cascada Cailor Borsa",
-    "channel": "Webcam Romania",
-    "thumbnail": "https://i.ytimg.com/vi/KT9F8TGaNW8/hqdefault.jpg",
-    "query": "webcam live waterfall",
-    "location": [
-      47.6554079,
-      24.6639308
-    ],
-    "locationName": "Borsa, Romania",
-    "timezone": "Europe/Bucharest",
-    "region": "eastern-europe",
-    "kind": "camera",
-    "fetchedAt": "2026-12-30T00:06:39.178Z"
-  },
-  {
     "videoId": "-q7PIgn8YLY",
     "title": "Lisbon Falls Relaxing Live Stream Full HD Africam",
     "channel": "Africam",
@@ -1471,22 +1773,6 @@
     "fetchedAt": "2026-12-30T00:06:40.531Z"
   },
   {
-    "videoId": "1WsHcgy_Zps",
-    "title": "RaspberryPi Live Camera Stream from Italy, beautiful countryside for coding, studying & scripting",
-    "channel": "Stream RaspberryPi",
-    "thumbnail": "https://i.ytimg.com/vi/1WsHcgy_Zps/hqdefault.jpg",
-    "query": "live camera countryside",
-    "location": [
-      44.3907504,
-      11.7782924
-    ],
-    "locationName": "Northern Italy",
-    "timezone": "Europe/Rome",
-    "region": "southern-europe",
-    "kind": "camera",
-    "fetchedAt": "2026-12-30T00:06:41.965Z"
-  },
-  {
     "videoId": "_0wPODlF9wU",
     "title": "Main Street Livecam, Canmore, Alberta",
     "channel": "CanmoreAlberta.com",
@@ -1501,22 +1787,6 @@
     "region": "canada",
     "kind": "camera",
     "fetchedAt": "2026-12-30T00:06:41.965Z"
-  },
-  {
-    "videoId": "BIno8_T0uKc",
-    "title": "Tuscany, Italy Live Webcam - Vineyard and Restaurant",
-    "channel": "Boston and Maine Live",
-    "thumbnail": "https://i.ytimg.com/vi/BIno8_T0uKc/hqdefault.jpg",
-    "query": "live camera countryside",
-    "location": [
-      43.4586541,
-      11.1389204
-    ],
-    "locationName": "Tuscany, Italy",
-    "timezone": "Europe/Rome",
-    "region": "southern-europe",
-    "kind": "camera",
-    "fetchedAt": "2026-12-30T00:06:43.494Z"
   },
   {
     "videoId": "4pIX1LDow44",
@@ -1983,22 +2253,6 @@
     "fetchedAt": "2026-12-29T21:35:34.433Z"
   },
   {
-    "videoId": "0mhSFxCNuKA",
-    "title": "🔴 Tallinn LIVE Webcam 4K | Old Town, Estonia | Digital.Tallinn CityCam 24/7",
-    "channel": "360PANO",
-    "thumbnail": "https://i.ytimg.com/vi/0mhSFxCNuKA/hqdefault.jpg",
-    "query": "live camera Tallinn",
-    "location": [
-      59.437242,
-      24.7572693
-    ],
-    "locationName": "Tallinn, Estonia",
-    "timezone": "Europe/Tallinn",
-    "region": "eastern-europe",
-    "kind": "camera",
-    "fetchedAt": "2026-12-29T21:35:37.355Z"
-  },
-  {
     "videoId": "jc3NRsILvr4",
     "title": "LIVE CAMERA Russian Cruiser Aurora St.Petersburg Russia Россия онлайн Санкт-Петербург крейсер Аврора",
     "channel": "Mobotix Webcams Russia Live",
@@ -2013,22 +2267,6 @@
     "region": "russia-central-asia",
     "kind": "camera",
     "fetchedAt": "2026-12-29T21:35:37.388Z"
-  },
-  {
-    "videoId": "DSVZvGa4ZOw",
-    "title": "Kuressaare live kaamera",
-    "channel": "Saarte Hääl",
-    "thumbnail": "https://i.ytimg.com/vi/DSVZvGa4ZOw/hqdefault.jpg",
-    "query": "live camera Tallinn",
-    "location": [
-      58.2527693,
-      22.4849207
-    ],
-    "locationName": "Kuressaare, Estonia",
-    "timezone": "Europe/Tallinn",
-    "region": "eastern-europe",
-    "kind": "camera",
-    "fetchedAt": "2026-12-29T21:35:37.421Z"
   },
   {
     "videoId": "Q3UhCgsWDw8",
@@ -2111,38 +2349,6 @@
     "fetchedAt": "2026-12-29T20:51:02.290Z"
   },
   {
-    "videoId": "mt7uE-n0YPI",
-    "title": "🔴 4K Live Cam of Ponte delle Guglie Venice - View from Hotel Leone Venezia  - Live stream ライブカメラ",
-    "channel": "I Love You Venice",
-    "thumbnail": "https://i.ytimg.com/vi/mt7uE-n0YPI/hqdefault.jpg",
-    "query": "live camera city",
-    "location": [
-      45.4371908,
-      12.3345898
-    ],
-    "locationName": "Venice, Italy",
-    "timezone": "Europe/Rome",
-    "region": "southern-europe",
-    "kind": "camera",
-    "fetchedAt": "2026-12-29T20:51:02.291Z"
-  },
-  {
-    "videoId": "sf8BtlhCHo4",
-    "title": "🔴 LIVE: Funchal Marina Webcam 2 Madeira Island | Madeira-Web",
-    "channel": "Madeira-Web",
-    "thumbnail": "https://i.ytimg.com/vi/sf8BtlhCHo4/hqdefault.jpg",
-    "query": "live camera city",
-    "location": [
-      32.6496497,
-      -16.9086783
-    ],
-    "locationName": "Funchal, Madeira",
-    "timezone": "Atlantic/Madeira",
-    "region": "southern-europe",
-    "kind": "camera",
-    "fetchedAt": "2026-12-29T20:51:02.291Z"
-  },
-  {
     "videoId": "vk5BHoDxXf0",
     "title": "서울 실시간 4K 한강 라이브🚗 24/7 SEOUL LIVE 韓國 ソウル ライブカメラ SKYline🌉🏙️ 여의도 서울달 마포 월드컵대교 한강공원 난지캠핑장 강변북로 LOFI",
     "channel": "RIVERWORKER",
@@ -2159,38 +2365,6 @@
     "fetchedAt": "2026-12-29T20:51:02.292Z"
   },
   {
-    "videoId": "28U-t3fA9ks",
-    "title": "🚢 Handelskade | Curacao World Heritage | LIVE Cam",
-    "channel": "SHOWME Caribbean",
-    "thumbnail": "https://i.ytimg.com/vi/28U-t3fA9ks/hqdefault.jpg",
-    "query": "live camera bridge",
-    "location": [
-      12.17,
-      -68.98
-    ],
-    "locationName": "Curacao",
-    "timezone": "America/Puerto_Rico",
-    "region": "central-america-caribbean",
-    "kind": "camera",
-    "fetchedAt": "2026-12-29T20:51:02.318Z"
-  },
-  {
-    "videoId": "Ea48y09PuNc",
-    "title": "GranCanaria.live | MiniGolf.com | Yumbo Center - Playa del Inglés - Gran Canaria. (4K)",
-    "channel": "Gran Canaria Live",
-    "thumbnail": "https://i.ytimg.com/vi/Ea48y09PuNc/hqdefault.jpg",
-    "query": "en vivo playa Havana",
-    "location": [
-      27.9580004,
-      -15.6062305
-    ],
-    "locationName": "Gran Canaria, Spain",
-    "timezone": "Atlantic/Canary",
-    "region": "southern-europe",
-    "kind": "camera",
-    "fetchedAt": "2026-12-29T18:20:33.247Z"
-  },
-  {
     "videoId": "nP7c0EbVKpY",
     "title": "Kaumualiʻi Highway Live Traffic & Weather Cam | Puhi, Kauaʻi | Kauai Motorsports",
     "channel": "HAWAIISTREAM",
@@ -2205,102 +2379,6 @@
     "region": "oceania",
     "kind": "camera",
     "fetchedAt": "2026-12-29T18:20:39.691Z"
-  },
-  {
-    "videoId": "Y3v2WGY-SDc",
-    "title": "Западной стены в Иерусалиме | הכותל | The Western Wall",
-    "channel": "הכותל המערבי ",
-    "thumbnail": "https://i.ytimg.com/vi/Y3v2WGY-SDc/hqdefault.jpg",
-    "query": "webcam live Jerusalem",
-    "location": [
-      31.7788472,
-      35.2257856
-    ],
-    "locationName": "Jerusalem, Israel",
-    "timezone": "Asia/Jerusalem",
-    "region": "middle-east",
-    "kind": "camera",
-    "fetchedAt": "2026-12-29T18:20:43.150Z"
-  },
-  {
-    "videoId": "LMHUcDktP-w",
-    "title": "The Western Wall - Main Plaza 🔴 Live Cam 🎬 | מצלמות הכותל",
-    "channel": "הכותל המערבי ",
-    "thumbnail": "https://i.ytimg.com/vi/LMHUcDktP-w/hqdefault.jpg",
-    "query": "webcam live Jerusalem",
-    "location": [
-      31.7788472,
-      35.2257856
-    ],
-    "locationName": "Jerusalem, Israel",
-    "timezone": "Asia/Jerusalem",
-    "region": "middle-east",
-    "kind": "camera",
-    "fetchedAt": "2026-12-29T18:20:43.193Z"
-  },
-  {
-    "videoId": "3CGGTwSf9Q4",
-    "title": "LIVE: Jerusalem as Israel–Iran Crisis Unfolds | 24/7",
-    "channel": "Daystar",
-    "thumbnail": "https://i.ytimg.com/vi/3CGGTwSf9Q4/hqdefault.jpg",
-    "query": "webcam live Jerusalem",
-    "location": [
-      31.7788472,
-      35.2257856
-    ],
-    "locationName": "Jerusalem, Israel",
-    "timezone": "Asia/Jerusalem",
-    "region": "middle-east",
-    "kind": "camera",
-    "fetchedAt": "2026-12-29T18:20:43.209Z"
-  },
-  {
-    "videoId": "gJsZdfSyPrM",
-    "title": "The Western Wall",
-    "channel": "הכותל המערבי ",
-    "thumbnail": "https://i.ytimg.com/vi/gJsZdfSyPrM/hqdefault.jpg",
-    "query": "webcam live Jerusalem",
-    "location": [
-      31.7788472,
-      35.2257856
-    ],
-    "locationName": "Jerusalem, Israel",
-    "timezone": "Asia/Jerusalem",
-    "region": "middle-east",
-    "kind": "camera",
-    "fetchedAt": "2026-12-29T18:20:43.234Z"
-  },
-  {
-    "videoId": "e2gC37ILQmk",
-    "title": "Ukraine live cam from Kyiv, Odessa, Kharkiv, Kramatorsk, Sloviansk, Donetsk, Dnipro...",
-    "channel": "TVL Trzcianka",
-    "thumbnail": "https://i.ytimg.com/vi/e2gC37ILQmk/hqdefault.jpg",
-    "query": "webcam live Jerusalem",
-    "location": [
-      50.45,
-      30.52
-    ],
-    "locationName": "Ukraine",
-    "timezone": "Europe/Kyiv",
-    "region": "eastern-europe",
-    "kind": null,
-    "fetchedAt": "2026-12-29T18:20:43.235Z"
-  },
-  {
-    "videoId": "qFFVN8TVWB0",
-    "title": "🔴 Palermo live webcam - Panoramica Teatro Massimo",
-    "channel": "Weather Italy - WS Cam",
-    "thumbnail": "https://i.ytimg.com/vi/qFFVN8TVWB0/hqdefault.jpg",
-    "query": "webcam live Jerusalem",
-    "location": [
-      38.1112268,
-      13.3524434
-    ],
-    "locationName": "Palermo, Italy",
-    "timezone": "Europe/Rome",
-    "region": "southern-europe",
-    "kind": "camera",
-    "fetchedAt": "2026-12-29T18:20:43.253Z"
   },
   {
     "videoId": "Go4VyYlkrIs",
@@ -2367,38 +2445,6 @@
     "fetchedAt": "2026-12-29T18:20:43.336Z"
   },
   {
-    "videoId": "SpE5lieibJk",
-    "title": "GranCanaria.live | MiniGolf.com | Yumbo Center - Playa de Inglés - Gran Canaria - NEW - LIVE webcam",
-    "channel": "Gran Canaria Live",
-    "thumbnail": "https://i.ytimg.com/vi/SpE5lieibJk/hqdefault.jpg",
-    "query": "live camera Havana",
-    "location": [
-      27.763014,
-      -15.5760324
-    ],
-    "locationName": "Playa de Inglés, Gran Canaria",
-    "timezone": "Atlantic/Canary",
-    "region": "southern-europe",
-    "kind": "camera",
-    "fetchedAt": "2026-12-29T15:50:13.631Z"
-  },
-  {
-    "videoId": "nviU2HYj-Jc",
-    "title": "🔴 4k Venice Italy Live Cam - Rialto Bridge Live Streaming from Palazzo Bembo - Live Webcam - ライブカメラ",
-    "channel": "I Love You Venice",
-    "thumbnail": "https://i.ytimg.com/vi/nviU2HYj-Jc/hqdefault.jpg",
-    "query": "live camera Venice",
-    "location": [
-      45.4371908,
-      12.3345898
-    ],
-    "locationName": "Venice, Italy",
-    "timezone": "Europe/Rome",
-    "region": "southern-europe",
-    "kind": "camera",
-    "fetchedAt": "2026-12-29T15:50:15.352Z"
-  },
-  {
     "videoId": "OVcVOJYXUsc",
     "title": "MaunaKea East view & Meteor shower LIVE from Subaru telescope NAOJ, Hawaii",
     "channel": "Asahi Astro LIVE　朝日新聞宇宙部",
@@ -2431,38 +2477,6 @@
     "fetchedAt": "2026-12-29T13:06:34.978Z"
   },
   {
-    "videoId": "xxDwVG0TvJ0",
-    "title": "Brasov City 360 Camera View | Ceasu Rau 🔴 Live Webcam | See Transylvania",
-    "channel": "See Transylvania",
-    "thumbnail": "https://i.ytimg.com/vi/xxDwVG0TvJ0/hqdefault.jpg",
-    "query": "webcam live castle",
-    "location": [
-      45.6525105,
-      25.6105654
-    ],
-    "locationName": "Brașov, Romania",
-    "timezone": "Europe/Bucharest",
-    "region": "eastern-europe",
-    "kind": "camera",
-    "fetchedAt": "2026-12-29T13:06:36.520Z"
-  },
-  {
-    "videoId": "8hgQsI1CfsY",
-    "title": "Castelul Bran - Dracula's Castle 🔴 Live Webcam | Casa din Bran",
-    "channel": "See Transylvania",
-    "thumbnail": "https://i.ytimg.com/vi/8hgQsI1CfsY/hqdefault.jpg",
-    "query": "webcam live castle",
-    "location": [
-      45.5163293,
-      25.3715671
-    ],
-    "locationName": "Bran, Romania",
-    "timezone": "Europe/Bucharest",
-    "region": "eastern-europe",
-    "kind": "camera",
-    "fetchedAt": "2026-12-29T13:06:36.520Z"
-  },
-  {
     "videoId": "l_8DrACHpwY",
     "title": "MELBOURNE Live from Platinum Apartments",
     "channel": "Melbourne Luxury Accommodation",
@@ -2493,22 +2507,6 @@
     "region": "south-asia",
     "kind": "camera",
     "fetchedAt": "2026-12-29T13:06:36.520Z"
-  },
-  {
-    "videoId": "o6nvwYPsDy0",
-    "title": "Kamera 02 - Czworobok",
-    "channel": "Urząd Miejski we Włodawie",
-    "thumbnail": "https://i.ytimg.com/vi/o6nvwYPsDy0/hqdefault.jpg",
-    "query": "webcam live Kraków",
-    "location": [
-      51.5466412,
-      23.553219
-    ],
-    "locationName": "Włodawa, Poland",
-    "timezone": "Europe/Warsaw",
-    "region": "eastern-europe",
-    "kind": "camera",
-    "fetchedAt": "2026-12-29T10:49:07.720Z"
   },
   {
     "videoId": "tuj4OvU6UZI",
@@ -3034,22 +3032,6 @@
     ],
     "locationName": "Kalahari Desert",
     "timezone": "Africa/Johannesburg",
-    "region": "africa",
-    "kind": "camera",
-    "fetchedAt": "2026-12-28T17:31:20.664Z"
-  },
-  {
-    "videoId": "xXZqU5vnEug",
-    "title": "LIVE Safari Webcam | Maasai Mara, Kenya | African Wildlife at Mara Bushtops",
-    "channel": "Bushtops Safaris",
-    "thumbnail": "https://i.ytimg.com/vi/xXZqU5vnEug/hqdefault.jpg",
-    "query": "live camera Botswana",
-    "location": [
-      -1.0959167,
-      35.8566088
-    ],
-    "locationName": "Maasai Mara, Kenya",
-    "timezone": "Asia/Riyadh",
     "region": "africa",
     "kind": "camera",
     "fetchedAt": "2026-12-28T17:31:20.664Z"
